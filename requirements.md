@@ -11,6 +11,7 @@
 - 로그인 화면 
 - 관리자 화면 
   - contents
+    - 리스팅/수정/삭제 
   - writer(글쓰기)
     - markdown : summernote, toast 에디터, preview 기능 필수 
     - 이미지 연동 : flikr 계정을 settings 에서 넣어서 이미지를 사이드/팝업에서 보여줄수 있게. 
