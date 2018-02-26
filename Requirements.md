@@ -39,3 +39,4 @@
 - 백업기능 
 - ATOM/RSS 지원 `/rss`
 - 팀 블로깅 지원?
+- static page 기능 지원 
