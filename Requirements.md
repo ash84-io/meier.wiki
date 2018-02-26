@@ -13,6 +13,7 @@
   - writer(글쓰기)
     - markdown : summernote, toast 에디터, preview 기능 필수 
     - 이미지 연동 : flikr 계정을 settings 에서 넣어서 이미지를 사이드/팝업에서 보여줄수 있게. 
+    - 위치/지도 
   - settings(설정)
     - 각종 SNS, 플리커, disqus 등 연동정보 설정
     - navigation(메뉴노출 설정)
