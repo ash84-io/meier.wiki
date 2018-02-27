@@ -17,10 +17,11 @@
     - 이미지 연동 : flikr 계정을 settings 에서 넣어서 이미지를 사이드/팝업에서 보여줄수 있게. 
     - 위치/지도 
   - settings(설정)
-    - 각종 SNS, 플리커, disqus 등 연동정보 설정
+    - title, desc, 각종 SNS, 플리커, disqus 등 연동정보 설정
     - navigation(메뉴노출 설정)
 
 ## 기타 
+- theme 시스템 지원 
 - 블로그 호스팅 서비스, docker 혹은 쉽게 연동할 수 있는 기능 필요 
 - 쉽게 github.io 에 올릴수 있는 기능 필요 
 - 백업기능 
