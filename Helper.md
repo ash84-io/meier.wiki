@@ -1,7 +1,6 @@
 ## header
 
 - blog title = `{{ blog_title }}`
-- blog link = `{{ blog_link }}`
 - blog desc = `{{ blog_desc }}`
 
 ## post list view 
